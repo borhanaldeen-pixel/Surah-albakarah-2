@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ff9900">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>سورة البقرة — القراءة</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="images/icon-192.png">
+<link rel="apple-touch-icon" href="images/icon-192.png">
+<link rel="preload" href="fonts/hafs.18.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="bar top">
+  <a class="title" href="home.html">سُورَةُ البَقَرَةِ</a>
+  <button id="pageBtn" aria-label="الانتقال إلى صفحة">١ / ١٠</button>
+  <button id="indexBtn" aria-label="الفهرس">☰</button>
+  <button id="audioBtn" aria-label="التلاوة">♫</button>
+  <button id="menuBtn" aria-label="القائمة" style="font-size:24px">⋮</button>
+</header>
+<main class="stage">
+  <div id="scroller"><div id="book"></div></div>
+  <div class="side" id="side"></div>
+  <div class="track"><i id="dot"></i></div>
+  <div class="dim"></div>
+</main>
+<div class="dock" id="autoBar" hidden>
+  <button id="autoPause">إيقاف مؤقت</button>
+  <span>السرعة</span><input type="range" id="speed" min="5" max="120" step="1" aria-label="سرعة التمرير">
+  <span id="timer"></span><button id="autoStop" aria-label="إنهاء التمرير">✕</button>
+</div>
+<div class="dock" id="player" hidden>
+  <span id="plTitle"></span>
+  <button id="plPrev" aria-label="الآية السابقة">⏮</button><button id="plBack" aria-label="تأخير ٥ ثوان">-5</button>
+  <button id="plPlay" aria-label="تشغيل أو إيقاف">▶</button><button id="plFwd" aria-label="تقديم ٥ ثوان">+5</button>
+  <button id="plNext" aria-label="الآية التالية">⏭</button>
+  <input type="range" id="plSeek" min="0" max="1000" value="0" aria-label="موضع التلاوة">
+  <button id="plMore" aria-label="خيارات التلاوة">⚙</button><button id="plClose" aria-label="إغلاق المشغل">✕</button>
+</div>
+<nav class="bar bottom">
+  <button id="prev">› السابق</button>
+  <div class="info"><b id="botPage"></b><small id="botRange"></small></div>
+  <button id="next">التالي ‹</button>
+</nav>
+<button id="exitFocus" aria-label="الخروج من وضع التركيز" hidden>✕</button>
+<script src="js/storage.js"></script>
+<script src="js/app.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/reader.js"></script>
+</body>
+</html>
